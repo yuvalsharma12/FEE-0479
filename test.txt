@@ -1,0 +1,21 @@
+2 most important topics:
+Min 25 max 50 words
+SUmmary/caption/keywords min 2 max 5 words
+
+1. useState
+Summary: useState is a React Hook used to manage state in functional components. 
+It allows developers to store, update, and display dynamic data whenever the state changes. 
+Keywords: State, Dynamic Data, Updates
+
+2. useEffect
+Summary:useEffect is a React Hook used to handle side effects in functional components, 
+such as fetching API data, updating the document title, and executing code when components 
+render.
+Keywords: Side Effects, API Calls, Rendering
+
+
+
+THREE APPS THAT I CREATED :
+1. Movie app- Created using react , it allows you to browse movies and view their details
+2. Student Portal app- where students can access academic information, manage profiles and view results
+3. to do list app- to add, delete or manage daily tasks
